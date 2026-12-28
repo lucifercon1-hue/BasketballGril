@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>亮橙色发绳</title>
+<g transform="rotate(12 32 32)">
+<circle cx="30" cy="35" r="18" fill="none" stroke="#20364c" stroke-width="10"/>
+<circle cx="30" cy="35" r="18" fill="none" stroke="#ff9243" stroke-width="5.5"/>
+<path d="M13 35Q14 46 25 51" fill="none" stroke="#fff5dc" stroke-width="2"/>
+<path d="M35 21Q23 21 20 11Q21 4 30 6Q40 7 39 17Q43 4 54 7Q61 14 54 21Q47 26 40 21L47 34 41 32 38 36 35 23 27 31 26 25 20 24Z" fill="#ff9243" stroke="#20364c" stroke-width="2.4"/>
+<path d="M28 11 35 17M50 13 43 18" fill="none" stroke="#e6572b" stroke-width="2.5"/>
+<circle cx="38" cy="19" r="5" fill="#ffce51" stroke="#20364c" stroke-width="2"/>
+</g>
+<g transform="translate(11 15) scale(1)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

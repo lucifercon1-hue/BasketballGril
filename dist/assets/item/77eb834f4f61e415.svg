@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>粉色小鸭车铃</title>
+<path d="M23 47V52Q31 61 42 52V47Z" fill="#355887" stroke="#20364c" stroke-width="2.4"/>
+<rect x="38" y="41" width="19" height="7" rx="3" fill="#355887" stroke="#20364c" stroke-width="2.4"/>
+<path d="M14 47C11 39 15 37 20 33Q14 15 32 14Q52 14 46 35L53 32Q55 47 42 48H19Z" fill="#ffce51" stroke="#20364c" stroke-width="2.4"/>
+<ellipse cx="31" cy="47" rx="19" ry="6" fill="#eb77a0" stroke="#20364c" stroke-width="2.3"/>
+<path d="M13 44Q15 34 31 34T49 44Q32 51 13 44Z" fill="#ff8fa8" stroke="#20364c" stroke-width="2.4"/>
+<path d="M18 42Q21 38 27 38" fill="none" stroke="#fff" stroke-width="2"/>
+<path d="M20 26Q8 23 8 29Q9 34 20 32Z" fill="#ff9243" stroke="#20364c" stroke-width="1.9"/>
+<circle cx="25" cy="26" r="2.5" fill="#20364c" stroke="none" stroke-width="2.3"/>
+<ellipse cx="35" cy="30" rx="4" ry="2.4" fill="#f99771" stroke="none" stroke-width="2.3"/>
+<path d="M13 21 17 18Q19 7 32 8Q47 8 48 24L39 26 36 21Z" fill="#ff8fa8" stroke="#20364c" stroke-width="2.4"/>
+<path d="M25 14 30 12" fill="none" stroke="#fff" stroke-width="2.5"/>
+<g transform="translate(51 11) scale(0.8)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

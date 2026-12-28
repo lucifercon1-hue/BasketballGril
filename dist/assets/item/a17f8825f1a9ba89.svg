@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#20364c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<title>逐风街球鞋</title>
+<g transform="rotate(-13 31 34)">
+<path d="M5 42 8 23q1-4 6-1l8 4 4-11q2-4 6-1l12 18 12 6q5 3 3 9l-6 4H10q-7 0-5-9Z" fill="#f46d5e"/>
+<path d="M6 40q12 0 17-5l5-9 17 7 11 5q5 2 3 9H7Z" fill="#fff7e2"/>
+<path d="M5 41q35 6 54 1l-1 7q-3 5-14 5H9q-6-1-4-13Z" fill="#e3534e"/>
+<path d="M9 46q29 4 48 0" stroke="white" stroke-width="3"/>
+<path d="M9 17 5 25m28-5-6 3m10 2-6 3m10 2-6 3" stroke-width="2.6"/>
+<path d="m13 38 13-8-3 6 13-2-17 8 2-5Z" fill="#ffce51" stroke-width="1.6"/>
+</g><path d="M4 12h17M7 18h7M4 56h13" stroke="#e75644" stroke-width="3"/>
+<path d="M53 3q1 5 5 6-4 1-5 6-1-5-5-6 4-1 5-6Z" fill="#ffcf52" stroke-width="1.5"/>
+</svg>

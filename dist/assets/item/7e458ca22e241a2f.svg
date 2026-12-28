@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>耐磨红鞋带</title>
+<g transform="rotate(-14 32 32)">
+<path d="M27 35Q16 41 7 49L12 54Q23 46 31 39L44 52 50 48 36 34Z" fill="#fa6461" stroke="#20364c" stroke-width="2.4"/>
+<path d="M6 48 12 46 16 51 11 55ZM42 50 47 45 52 50 47 55Z" fill="#fff5dc" stroke="#20364c" stroke-width="1.9"/>
+<path d="M32 34C8 44 0 22 12 15Q22 9 32 27C42 6 56 13 57 23C58 36 44 39 32 34Z" fill="#fa6461" stroke="#20364c" stroke-width="2.4"/>
+<path d="M26 30Q15 31 13 25Q13 15 22 24ZM38 30Q49 31 50 25Q50 15 42 24Z" fill="#fff5dc" stroke="#20364c" stroke-width="1.8"/>
+<path d="M10 22Q12 15 18 17M45 17 49 17" fill="none" stroke="#fff5dc" stroke-width="2"/>
+<rect x="26" y="24" width="12" height="14" rx="4" fill="#fa4b43" stroke="#20364c" stroke-width="2.4"/>
+<path d="M29 28V33" fill="none" stroke="#ff8fa8" stroke-width="2"/>
+</g>
+<g transform="translate(49 11) scale(0.76)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

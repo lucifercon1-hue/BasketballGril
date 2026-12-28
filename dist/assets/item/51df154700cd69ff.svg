@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>口袋速写本</title>
+<g transform="rotate(-9 32 32)">
+<rect x="11" y="10" width="37" height="46" rx="4" fill="#8771cf" stroke="#20364c" stroke-width="2.4"/>
+<rect x="11" y="7" width="37" height="45" rx="4" fill="#c5b4fe" stroke="#20364c" stroke-width="2.4"/>
+<rect x="19" y="15" width="23" height="23" rx="2" fill="#fff5dc" stroke="#20364c" stroke-width="1.7"/>
+<path d="M23 32 29 25 33 30 37 26M10 15H16M10 23H16M10 31H16M10 39H16M10 47H16" fill="none" stroke="#20364c" stroke-width="2.4"/>
+<circle cx="35" cy="21" r="2.5" fill="#ff9243" stroke="none" stroke-width="2.3"/>
+<path d="M23 44H36" fill="none" stroke="#785cc2" stroke-width="2.7"/>
+</g>
+<g transform="rotate(25 47 38)">
+<rect x="43" y="19" width="8" height="30" rx="2" fill="#ffce51" stroke="#20364c" stroke-width="2.4"/>
+<rect x="43" y="16" width="8" height="6" rx="1" fill="#ff8fa8" stroke="#20364c" stroke-width="2"/>
+<path d="M43 48 47 56 51 48Z" fill="#fff5dc" stroke="#20364c" stroke-width="2"/>
+<path d="M47 53V55" fill="none" stroke="#20364c" stroke-width="2.2"/>
+</g>
+</svg>

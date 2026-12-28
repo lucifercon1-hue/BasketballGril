@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>战术板</title>
+<g transform="rotate(-10 32 32)">
+<rect x="11" y="9" width="42" height="49" rx="5" fill="#31af9f" stroke="#20364c" stroke-width="2.4"/>
+<rect x="16" y="15" width="32" height="37" rx="2" fill="#198b83" stroke="#fff5dc" stroke-width="1.8"/>
+<path d="M16 31H48M25 52V41H39V52M25 41A7 7 0 0 1 39 41" fill="none" stroke="#fff5dc" stroke-width="1.5"/>
+<rect x="22" y="6" width="20" height="10" rx="3" fill="#a8c7d8" stroke="#20364c" stroke-width="2.4"/>
+<circle cx="32" cy="10" r="1.6" fill="#20364c" stroke="none" stroke-width="2.3"/>
+<circle cx="23" cy="23" r="3.2" fill="#ffce51" stroke="#20364c" stroke-width="1.7"/>
+<circle cx="40" cy="39" r="3.2" fill="#fa6461" stroke="#20364c" stroke-width="1.7"/>
+<path d="M19 42 24 37M19 37 24 42M31 28Q37 20 43 24M39 26 43 24 41 20" fill="none" stroke="#fff" stroke-width="2.3"/>
+</g>
+<g transform="translate(53 11) scale(0.7)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>
