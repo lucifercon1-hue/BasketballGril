@@ -3779,6 +3779,8 @@ async function send(openingDate,{simulate=false,result='未记录',resume=null}=
   actionTargets:openingDate||!runtime.inMatch?roundActions.flatMap(a=>a.targets):[]
  }
  if(next.教练.行动值.当前<cost)return toast('行动力不足，请补给或进入下一天')
+ // 手动发送后收起功能面板，让正文有空间显示回复；换日、续接和模拟回执保持原状。
+ if(!openingDate&&!simulate&&!resume&&!$('ml-daily').classList.contains('folded'))toggle(true)
  const releaseClick=storyControls.markSend?.()
  setBusy(true)
  try{
