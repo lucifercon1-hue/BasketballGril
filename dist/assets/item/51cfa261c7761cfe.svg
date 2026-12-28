@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>金桔签</title>
+<g transform="rotate(-13 32 32)">
+<path d="M9 13H55Q59 13 59 17V26C51 26 51 38 59 38V47Q59 51 55 51H9Q5 51 5 47V38C13 38 13 26 5 26V17Q5 13 9 13Z" fill="#ffce51" stroke="#20364c" stroke-width="2.4"/>
+<path d="M7 40Q24 46 57 39V46Q57 49 54 49H10Q7 49 7 46Z" fill="#f49b35" stroke="none" stroke-width="0"/>
+<path d="M10 18H37M11 46H37" fill="none" stroke="#fff5dc" stroke-width="1.7"/>
+<path d="M42 15V18M42 23V26M42 31V34M42 39V42M42 47V49" fill="none" stroke="#20364c" stroke-width="1.8"/>
+<path d="M47 22H52M47 27H50M47 32H49M47 37H50M47 42H52" fill="none" stroke="#fff5dc" stroke-width="1.9"/>
+<circle cx="26" cy="33" r="10" fill="#ff9243" stroke="#20364c" stroke-width="2"/>
+<path d="M26 24Q26 16 36 19Q34 26 26 24Z" fill="#36c9b6" stroke="#20364c" stroke-width="1.8"/>
+<path d="M20 32 22 29" fill="none" stroke="#fff5dc" stroke-width="2.5"/>
+<circle cx="31" cy="36" r="1" fill="#da4c27" stroke="none" stroke-width="2.3"/>
+</g>
+<g transform="translate(49 8) scale(0.74)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+<g transform="translate(14 53) scale(0.75)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

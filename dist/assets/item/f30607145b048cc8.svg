@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>抢篮板训练盖</title>
+<path d="M11 36 18 53Q32 60 46 53L53 36Z" fill="#e2f6ff" stroke="#20364c" stroke-width="2.4"/>
+<path d="M13 39 27 55M23 40 36 56M33 40 45 53M42 40 49 46M50 39 37 55M40 40 27 55M30 40 19 53M20 40 15 47" fill="none" stroke="#355887" stroke-width="1.5"/>
+<ellipse cx="32" cy="35" rx="26" ry="9" fill="#fa6461" stroke="#20364c" stroke-width="2.3"/>
+<path d="M11 34Q32-1 53 34Q33 45 11 34Z" fill="#ffce51" stroke="#20364c" stroke-width="2.4"/>
+<path d="M32 22V36M24 24Q20 29 19 34M40 24Q44 29 45 34" fill="none" stroke="#df8030" stroke-width="1.9"/>
+<path d="M14 21 8 15M46 17 51 11M28 13 26 7" fill="none" stroke="#fa6461" stroke-width="3"/>
+<g transform="translate(49 23) scale(0.8)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

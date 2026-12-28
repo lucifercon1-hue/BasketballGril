@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>花卉扑克牌</title>
+<g transform="rotate(-22 32 32)">
+<rect x="10" y="12" width="31" height="42" rx="4" fill="#e77d9a" stroke="#20364c" stroke-width="2.4"/>
+<rect x="14" y="16" width="23" height="34" rx="2" fill="none" stroke="#fff5dc" stroke-width="1.8"/>
+</g>
+<g transform="rotate(13 32 32)">
+<rect x="22" y="9" width="32" height="45" rx="4" fill="#fff5dc" stroke="#20364c" stroke-width="2.4"/>
+<g transform="translate(38 31) scale(0.83)">
+<path d="M0-7C-5-17-14-7-8-2C-19-1-13 12-5 7C-5 19 8 14 6 6C15 11 18-3 8-3C15-11 3-16 0-7Z" fill="#ff8fa8" stroke="#20364c" stroke-width="1.8"/>
+<circle cx="0" cy="0" r="3.6" fill="#ffce51" stroke="#20364c" stroke-width="1.4"/>
+</g>
+<path d="M26 17 29 13 32 17 29 21ZM44 46 47 42 50 46 47 50Z" fill="#c43e62" stroke="none" stroke-width="2.4"/>
+</g>
+<g transform="translate(16 10) scale(0.8)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>
