@@ -1,0 +1,17 @@
+{
+  "id": "d63d668a-9229-4b00-9cce-88cb160dc101",
+  "scriptName": "明澜女篮 · 显示时清理变量与协议标签",
+  "findRegex": "/()(?:<(UpdateVariable|json_?patch|Analysis)\\b[^>]*>[\\s\\S]*?(?:<\\/\\2\\s*>|$)|<\\/(?:UpdateVariable|json_?patch|Analysis)\\s*>|<StatusPlaceHolderImpl\\s*\\/>|(?:^|\\n)[ \\t]*\\[\\s*(?:\\]|\\{\\s*\"op\"\\s*:[\\s\\S]*?\\}\\s*\\])\\s*$|<\\/?content>|<CG>[^<\\r\\n]+<\\/?CG>|<options>[\\s\\S]*?(?:<\\/options>|$))/gi",
+  "replaceString": "$1",
+  "placement": [
+    2
+  ],
+  "markdownOnly": true,
+  "promptOnly": false,
+  "trimStrings": [],
+  "disabled": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

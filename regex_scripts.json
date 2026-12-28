@@ -1,0 +1,70 @@
+[
+  {
+    "id": "4420019f-74b8-4290-9427-19806eac9982",
+    "scriptName": "明澜女篮 · 开场加载界面",
+    "findRegex": "/^\\s*<content>[\\s\\S]*?<\\/content>\\s*<StatusPlaceHolderImpl\\s*\\/>\\s*$/",
+    "replaceString": "```\n<body>\n正在加载明澜女篮…\n<script>\n(() => {\n  if (window === window.top || !window.jQuery) {\n    document.currentScript.before('请启用酒馆助手的 iframe 渲染。')\n    return\n  }\n  const body = window.jQuery(document.body)\n  const entry = 'https://raw.githubusercontent.com/lucifercon1-hue/BasketballGril/391c261f0e67c0c78f640239a9c36b55192c4fe5/dist/index.html'\n  body.attr('data-ml-entry', entry).load(entry, function (_, status) {\n    if (status === 'error') body.text('明澜女篮加载失败，请检查 GitHub 网络连接后重新加载聊天。')\n  })\n})()\n</script>\n</body>\n```",
+    "placement": [
+      2
+    ],
+    "markdownOnly": true,
+    "promptOnly": false,
+    "trimStrings": [],
+    "disabled": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "96a87354-ea2e-47ba-b65a-92cf9237db21",
+    "scriptName": "明澜女篮 · 隐藏游戏指令楼层",
+    "findRegex": "/(^)\\s*(?:<历史指令>[\\s\\S]*?<\\/历史指令>\\s*)?<当前信息>[\\s\\S]*?<\\/当前信息>[\\s\\S]*$/",
+    "replaceString": "$1",
+    "placement": [
+      1
+    ],
+    "markdownOnly": true,
+    "promptOnly": false,
+    "trimStrings": [],
+    "disabled": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "309fa24f-7708-42a1-973a-fa517c5a0698",
+    "scriptName": "明澜女篮 · 历史提示词清理变量与占位符",
+    "findRegex": "/()(?:<(UpdateVariable|json_?patch|Analysis)\\b[^>]*>[\\s\\S]*?(?:<\\/\\2\\s*>|$)|<\\/(?:UpdateVariable|json_?patch|Analysis)\\s*>|<StatusPlaceHolderImpl\\s*\\/>|(?:^|\\n)[ \\t]*\\[\\s*(?:\\]|\\{\\s*\"op\"\\s*:[\\s\\S]*?\\}\\s*\\])\\s*$)/gi",
+    "replaceString": "$1",
+    "placement": [
+      2
+    ],
+    "markdownOnly": false,
+    "promptOnly": true,
+    "trimStrings": [],
+    "disabled": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "d63d668a-9229-4b00-9cce-88cb160dc101",
+    "scriptName": "明澜女篮 · 显示时清理变量与协议标签",
+    "findRegex": "/()(?:<(UpdateVariable|json_?patch|Analysis)\\b[^>]*>[\\s\\S]*?(?:<\\/\\2\\s*>|$)|<\\/(?:UpdateVariable|json_?patch|Analysis)\\s*>|<StatusPlaceHolderImpl\\s*\\/>|(?:^|\\n)[ \\t]*\\[\\s*(?:\\]|\\{\\s*\"op\"\\s*:[\\s\\S]*?\\}\\s*\\])\\s*$|<\\/?content>|<CG>[^<\\r\\n]+<\\/?CG>|<options>[\\s\\S]*?(?:<\\/options>|$))/gi",
+    "replaceString": "$1",
+    "placement": [
+      2
+    ],
+    "markdownOnly": true,
+    "promptOnly": false,
+    "trimStrings": [],
+    "disabled": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  }
+]

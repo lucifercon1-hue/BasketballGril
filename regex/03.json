@@ -1,0 +1,17 @@
+{
+  "id": "309fa24f-7708-42a1-973a-fa517c5a0698",
+  "scriptName": "明澜女篮 · 历史提示词清理变量与占位符",
+  "findRegex": "/()(?:<(UpdateVariable|json_?patch|Analysis)\\b[^>]*>[\\s\\S]*?(?:<\\/\\2\\s*>|$)|<\\/(?:UpdateVariable|json_?patch|Analysis)\\s*>|<StatusPlaceHolderImpl\\s*\\/>|(?:^|\\n)[ \\t]*\\[\\s*(?:\\]|\\{\\s*\"op\"\\s*:[\\s\\S]*?\\}\\s*\\])\\s*$)/gi",
+  "replaceString": "$1",
+  "placement": [
+    2
+  ],
+  "markdownOnly": false,
+  "promptOnly": true,
+  "trimStrings": [],
+  "disabled": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}
