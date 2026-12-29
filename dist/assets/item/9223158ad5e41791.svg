@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#20364c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<title>四人牌桌点心盒</title>
+<g transform="translate(1.2241 1.1034) scale(0.9655)">
+<g transform="rotate(10 32 31)">
+<rect x="8" y="12" width="48" height="45" rx="7" fill="#308474"/>
+<rect x="8" y="7" width="48" height="46" rx="7" fill="#80ddbe"/>
+<rect x="12" y="11" width="40" height="38" rx="4" fill="#fff1ca" stroke-width="1.7"/>
+<path d="M32 11v38M12 30h40" stroke-width="2"/>
+<path d="M16 20q6-12 13 0l-1 5H17Z" fill="#ffb653" stroke-width="1.6"/>
+<path d="M19 19l1 3m4-4 1 4" stroke="#cc672c" stroke-width="1.6"/>
+<circle cx="42" cy="20" r="7" fill="#ffabb4" stroke-width="1.6"/>
+<circle cx="42" cy="20" r="2.5" fill="#ffe677" stroke-width="1.4"/>
+<path d="M15 42q0-13 14-5l-6 8Z" fill="#c49060" stroke-width="1.6"/>
+<path d="M36 43q0-12 7-9t6 9Z" fill="#97c977" stroke-width="1.6"/></g>
+<g transform="rotate(-16 48 47)"><rect x="40" y="36" width="16" height="22" rx="3" fill="#fffefa"/>
+<path d="M48 44c-5-6-10 2 0 9 10-7 5-15 0-9Z" fill="#f66371" stroke="none"/></g>
+</g>
+</svg>

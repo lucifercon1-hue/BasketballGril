@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
 <title>粉色小鸭车铃</title>
+<g transform="translate(-2.9665 -1.8947) scale(1.0718)">
 <path d="M23 47V52Q31 61 42 52V47Z" fill="#355887" stroke="#20364c" stroke-width="2.4"/>
 <rect x="38" y="41" width="19" height="7" rx="3" fill="#355887" stroke="#20364c" stroke-width="2.4"/>
 <path d="M14 47C11 39 15 37 20 33Q14 15 32 14Q52 14 46 35L53 32Q55 47 42 48H19Z" fill="#ffce51" stroke="#20364c" stroke-width="2.4"/>
@@ -13,5 +14,6 @@
 <path d="M25 14 30 12" fill="none" stroke="#fff" stroke-width="2.5"/>
 <g transform="translate(51 11) scale(0.8)">
 <path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
 </g>
 </svg>

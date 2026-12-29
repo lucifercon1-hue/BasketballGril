@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
 <title>木棉花丝巾</title>
+<g transform="translate(-2.2667 -1.8507) scale(1.0667 1.1144)">
 <g transform="rotate(-10 32 32)">
 <path d="M16 10Q39 17 48 9L57 46 45 43 36 55 25 36 10 49 13 30 6 25Z" fill="#a62e53" stroke="#20364c" stroke-width="2.4"/>
 <path d="M16 10Q23 26 42 27L48 9Q37 16 16 10Z" fill="#651d43" stroke="#20364c" stroke-width="2.4"/>
@@ -12,5 +13,6 @@
 </g>
 <g transform="translate(11 13) scale(0.77)">
 <path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
 </g>
 </svg>

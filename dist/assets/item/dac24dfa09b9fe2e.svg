@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#20364c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
 <title>四号战术手账</title>
+<g transform="translate(0.7059 1.8824) scale(0.9412)">
 <g transform="rotate(-10 31 32)">
 <rect x="10" y="10" width="42" height="48" rx="5" fill="#288d93"/>
 <rect x="12" y="7" width="40" height="47" rx="5" fill="#95edda"/>
@@ -14,4 +15,5 @@
 <ellipse cx="49" cy="49" rx="11" ry="9" fill="#fff3d0"/>
 <path d="M44 47v1m10-1v1m-7 3 2 1 2-1" stroke-width="2"/>
 <path d="M53 3q1 5 5 6-4 1-5 6-1-5-5-6 4-1 5-6Z" fill="#ffcf52" stroke-width="1.5"/>
+</g>
 </svg>
