@@ -339,6 +339,8 @@ textarea{grid-row:1;grid-column:1/3;width:100%;padding:7px}
 .head-tools button{width:36px;height:36px;color:#d6faf2;background:#ffffff12;border:1px solid #ffffff20}
 /* 紧贴正文上沿，滚动正文或出现回复警告时仍可编辑。 */
 .story-tools{position:relative;flex:0 0 0;z-index:2}
+#story-history{position:absolute;top:9px;right:14px;width:32px;line-height:24px;text-align:center;border-radius:8px;background:#e3eeeb;color:#305e5b;font-size:12px}
+#story-history:not([hidden])+#edit-reply{visibility:hidden}
 #edit-reply{position:absolute;top:9px;right:14px;width:32px;height:32px;border-radius:50%;background:white;color:var(--sea);border:1px solid color-mix(in srgb,var(--sea) 24%,white);box-shadow:0 2px 6px #15334817}
 #edit-reply svg{width:17px;height:17px}
 #stop-reply{position:absolute;top:48px;right:14px;width:32px;height:32px;border-radius:50%;background:#fff;border:1px solid #c5d2d4;color:#687e85}
@@ -373,7 +375,7 @@ textarea{grid-row:1;grid-column:1/3;width:100%;padding:7px}
 .edit-status{color:#a24928}
 .edit-status:empty{display:none}
 @media(max-width:680px){
- #edit-reply{top:6px;right:11px}
+ #edit-reply,#story-history{top:6px;right:11px}
  #stop-reply{top:45px;right:11px}
  #modal:has(.reply-editor){padding:14px}
  #content:has(.reply-editor){margin:9px 0}
@@ -494,6 +496,7 @@ textarea{grid-row:1;grid-column:1/3;width:100%;padding:7px}
 @media(max-height:700px){
  #ml-daily:not(.folded) #story{min-height:34px;padding-right:83px}
  #ml-daily:not(.folded) :is(#edit-reply,#stop-reply){top:3px;width:28px;height:28px}
+ #ml-daily:not(.folded) #story-history{top:5px}
  #ml-daily:not(.folded) #stop-reply{right:49px}
 }
 
@@ -728,6 +731,7 @@ textarea{grid-row:1;grid-column:1/3;width:100%;padding:7px}
 </header>
 <div id="reply-warning" role="status" aria-live="polite" hidden></div>
 <div class="story-tools">
+  <span id="story-history" role="status" aria-label="正在显示上轮剧情" title="正在显示上轮剧情" hidden>上轮</span>
   <button id="edit-reply" aria-haspopup="dialog" aria-controls="modal" aria-label="编辑回复" title="编辑当前助手回复" data-icon="编辑" disabled></button>
   <button id="stop-reply" type="button" aria-label="停止助手回复" title="当前没有正在生成的回复" disabled></button>
 </div>
@@ -2274,6 +2278,7 @@ function replyChannel(host,onChange,timeoutMinutes,onClock){
  }
  function generation(active,reason='用时'){
   if(disposed)return
+  const interrupted=!active&&(!!clock?.reason||reason==='已停止'||context()?.streamingProcessor?.isStopped)
   host.clearTimeout(startCheck)
   generating=active;stopping=false;revision++
   if(active){
@@ -2290,7 +2295,7 @@ function replyChannel(host,onChange,timeoutMinutes,onClock){
    clock=null
   }
   pending=null
-  onChange()
+  onChange(active?'started':interrupted?'interrupted':'ended')
  }
  async function stop(timeout=false){
   const now=current()
@@ -2335,18 +2340,25 @@ function replyChannel(host,onChange,timeoutMinutes,onClock){
    throw Error('酒馆重生成入口不可用')
   }}
  }
- function read(){
+ // 编辑只读当前楼。回顾从指定楼之前往前找，跳过玩家楼、占位和不可见消息。
+ function read(before){
   const now=current()
   if(!helper?.getChatMessages)throw Error('酒馆助手的楼层读取接口不可用')
   const end=now?.chat?.length-1
   const last=Number.isInteger(end)?end:helper.getLastMessageId()
-  for(let i=last;i>=0;i--){
+  for(let i=before==null?last:Math.min(last,before-1);i>=0;i--){
    const row=now?.chat?.[i]
    if(row?.is_system||row?.extra?.type==='narrator')continue
-   if(row?.is_user)return {unanswered:true,id:i}
+   if(row?.is_user){
+    if(before==null)return {unanswered:true,id:i}
+    continue
+   }
    const [item]=helper.getChatMessages(i,{role:'assistant',include_swipes:false})
    if(!item||item.role!=='assistant'||item.is_hidden||item.message_id!==i)continue
-   if(!item.message?.trim()||item.message.trim()==='...')return {unanswered:true,id:i}
+   if(!item.message?.trim()||item.message.trim()==='...'){
+    if(before==null)return {unanswered:true,id:i}
+    continue
+   }
    const swipe=row?.swipe_id??item.swipe_id??0
    return {id:i,swipe,last,row,source:item.message}
   }
@@ -2420,7 +2432,7 @@ function replyChannel(host,onChange,timeoutMinutes,onClock){
   onChange()
  })
  for(const key of ['MESSAGE_EDITED','MESSAGE_UPDATED','MESSAGE_SWIPED','MESSAGE_SWIPE_DELETED','MESSAGE_DELETED','MESSAGE_SENT'])
-  listen(key,()=>onChange())
+  listen(key,()=>onChange(key))
  listen('CHAT_CHANGED',()=>{
   if(context()?.chatId!==chat||context()?.characterId!==card)dispose()
   onChange()
@@ -2692,10 +2704,10 @@ function initStory(sample){
   if(status==='已超时')toast('回复超时，已停止。可手动重新生成')
  }
  const channel=replyChannel(window,syncReply,()=>prefs.timeout,showTime)
- let source='',shown=null
- function display(reply){
+ const historyLabel=$('story-history')
+ let source='',shown=null,interrupted=null
+ function display(reply,result=extractStory(reply,prefs.tag,{variablesParsed:shown?.id===0})){
   source=reply
-  const result=extractStory(source,prefs.tag,{variablesParsed:shown?.id===0})
   showReplyWarning(result)
   if(result.error){
    root.replaceChildren()
@@ -2715,7 +2727,10 @@ function initStory(sample){
   prefs=next
   if(retime)channel?.refreshClock()
   styleReading(root,prefs)
-  if(reread)display(source)
+  if(reread){
+   if(channel&&!channel.locked()){shown=null;syncReply()}
+   else display(source)
+  }
   try{
    storage.setItem(readingKey,JSON.stringify(prefs))
    toast('阅读设置已保存')
@@ -2733,7 +2748,32 @@ function initStory(sample){
   $('options').prepend(reset)
   input.focus();input.setSelectionRange(0,0);input.scrollTop=0
  }
- function syncReply(){
+ function clearStory(message){
+  shown=null;source=''
+  historyLabel.hidden=true
+  $('reply-warning').hidden=true
+  root.textContent=message
+ }
+ // 保留原节点、插图和阅读位置。仅在总页中途挂载或楼层切换时回查历史。
+ function review(before,reload=false){
+  if(reload||!shown){
+   let prior=channel.read(before)
+   while(prior){
+    const parsed=extractStory(prior.source,prefs.tag,{variablesParsed:true})
+    if(parsed.body&&!parsed.incomplete)break
+    prior=channel.read(prior.id)
+   }
+   if(!prior)return false
+   if(!channel.same(shown,prior)){
+    shown=prior
+    display(prior.source)
+   }
+  }
+  historyLabel.hidden=false
+  $('reply-warning').hidden=true
+  return true
+ }
+ function syncReply(event){
   const active=!!channel?.locked()
   stop.disabled=!active||channel.stopping
   stop.classList.toggle('pending',active&&channel.stopping)
@@ -2747,26 +2787,48 @@ function initStory(sample){
    refreshLocks()
   }
   edit.disabled=true
-  if(active){
-   if(!shown)root.textContent='正在等待助手回复…'
-   return
-  }
   try{
-   const latest=channel?channel.read():{local:true,source:source||sampleReply()}
-   if(!latest||latest.unanswered){
-    shown=null;source=''
-    $('reply-warning').hidden=true
-    root.textContent=latest?.unanswered?'本轮尚未收到助手回复。可点「重新生成」继续，输入框草稿会保留。':'当前聊天还没有可编辑的助手回复。'
+   if(active&&shown){
+    review()
     return
    }
+   const latest=channel?channel.read():{local:true,source:source||sampleReply()}
+   if(active){
+    if(!review(latest?.id===0?1:latest?.id??0))clearStory('正在等待助手回复…')
+    return
+   }
+   const changed=['MESSAGE_SWIPED','MESSAGE_SWIPE_DELETED','MESSAGE_EDITED','MESSAGE_DELETED'].includes(event)
+   if(changed||event==='MESSAGE_SENT'||event==='ended'&&!channel.same(interrupted,latest))interrupted=null
+   // 停止后酒馆仍可能发送收信和更新事件，纯文本残片也不能顶掉上轮。
+   if(event==='interrupted'&&latest&&!channel.same(shown,latest))interrupted=latest
+   if(!latest||latest.unanswered){
+    if(latest&&review(latest.id,changed))return
+    clearStory(latest?'本轮尚未收到助手回复。可点「重新生成」继续，输入框草稿会保留。':'当前聊天还没有可编辑的助手回复。')
+    return
+   }
+   if(channel&&interrupted&&(interrupted.unanswered||interrupted.row===latest.row&&interrupted.swipe===latest.swipe)){
+    if(!review(latest.id))clearStory('本轮回复已中断，可点「重新生成」继续。')
+    return
+   }
+   const wasHistory=!historyLabel.hidden
+   if(channel?channel.same(shown,latest):shown?.source===latest.source){
+    edit.disabled=false
+    historyLabel.hidden=true
+    if(wasHistory)showReplyWarning(extractStory(source,prefs.tag,{variablesParsed:shown.id===0}))
+    return
+   }
+   const parsed=extractStory(latest.source,prefs.tag,{variablesParsed:latest.id===0})
+   if(channel&&latest.id>0&&(parsed.incomplete||parsed.error)&&review(latest.id,changed)){
+    showReplyWarning(parsed)
+    return
+   }
+   historyLabel.hidden=true
    edit.disabled=false
-   if(channel?channel.same(shown,latest):shown?.source===latest.source)return
    shown=latest
-   display(latest.source)
+   display(latest.source,parsed)
   }catch(err){
-   shown=null;source=''
-   $('reply-warning').hidden=true
-   root.textContent=err.message
+   interrupted=null
+   clearStory(err.message)
   }
  }
  stop.onclick=async()=>{
@@ -2802,7 +2864,7 @@ function initStory(sample){
   if(playLocked()||modal.open||channel?.locked())return
   if(channel)syncReply()
   else shown={local:true,source}
-  if(!shown)return
+  if(!shown||edit.disabled)return
   const base=shown
   openReplyEditor(base,prefs.tag,async next=>{
    const top=root.scrollTop
