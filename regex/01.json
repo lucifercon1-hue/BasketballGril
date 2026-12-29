@@ -2,7 +2,7 @@
   "id": "4420019f-74b8-4290-9427-19806eac9982",
   "scriptName": "明澜女篮 · 开场加载界面",
   "findRegex": "/^\\s*(?:<content>[\\s\\S]*?<\\/content>\\s*|[\\s\\S]*?九月一号早上，明澜中学[\\s\\S]*?\\n[ \\t]*)<StatusPlaceHolderImpl\\s*\\/>\\s*$/",
-  "replaceString": "```\n<body>\n正在加载明澜女篮…\n<script>\n(() => {\n  if (window === window.top || !window.jQuery) {\n    document.currentScript.before('请启用酒馆助手的 iframe 渲染。')\n    return\n  }\n  const body = window.jQuery(document.body)\n  const entry = 'https://testingcf.jsdelivr.net/gh/lucifercon1-hue/BasketballGril@414c5a271d744c0bf957f21bed9dbccb874b2d8a/dist/index.html'\n  body.attr('data-ml-entry', entry).load(entry, function (_, status) {\n    if (status === 'error') body.text('明澜女篮加载失败，请检查 testingcf.jsdelivr.net 网络连接后重新加载聊天。')\n  })\n})()\n</script>\n</body>\n```",
+  "replaceString": "```\n<body>\n正在加载明澜女篮…\n<script>\n(() => {\n  if (window === window.top || !window.jQuery) {\n    document.currentScript.before('请启用酒馆助手的 iframe 渲染。')\n    return\n  }\n  const body = window.jQuery(document.body)\n  const entry = 'https://raw.githubusercontent.com/lucifercon1-hue/BasketballGril/a98cb322f86e1ae246dce3822d080d1f838c1a71/dist/index.html'\n  body.attr('data-ml-entry', entry).load(entry, function (_, status) {\n    if (status === 'error') body.text('明澜女篮加载失败，请检查 raw.githubusercontent.com 网络连接后重新加载聊天。')\n  })\n})()\n</script>\n</body>\n```",
   "placement": [
     2
   ],
