@@ -1712,7 +1712,8 @@ function createTavernRounds(host,config,book,{restore,report,refresh}){
  async function send({text,before,gifts,flags,prepare,commit}){
   requireReady()
   const previous=book.latest(),same=capture(previous)
-  if(!row(previous)||row(previous).is_system||row(previous).is_user||waiting)
+  const last=row(previous)
+  if(!last||(last.is_system&&!isGameOpening(previous,last))||last.is_user||waiting)
    throw Error('上一轮尚未完成，请先点重新生成或检查当前楼层')
   if(!valid(read(previous)))throw Error('未读取到当前楼层的 MVU 初值或结构，请检查内置世界书和 MVU 初始化')
   const token=host.crypto.getRandomValues(new Uint32Array(4)).join('-')
@@ -2191,6 +2192,11 @@ function replyRanges(source,tag){
  return ranges
 }
 
+// 隐藏助手也使用 is_system。只放行本卡带开场标记的第 0 楼，不修改发送给模型的历史。
+function isGameOpening(id,row){
+ return id===0&&!row?.is_user&&row?.extra?.type!=='narrator'&&row?.mes?.includes('<StatusPlaceHolderImpl/>')
+}
+
 // 酒馆助手 4.9.3，src/function/chat_message.ts。仅写 message，助手会同步当前候选。
 // 不刷新挂载页面的楼层，避免整个总页被正则重新加载。保存后重新读取核对。
 function replyChannel(host,onChange,timeoutMinutes,onClock){
@@ -2348,13 +2354,14 @@ function replyChannel(host,onChange,timeoutMinutes,onClock){
   const last=Number.isInteger(end)?end:helper.getLastMessageId()
   for(let i=before==null?last:Math.min(last,before-1);i>=0;i--){
    const row=now?.chat?.[i]
-   if(row?.is_system||row?.extra?.type==='narrator')continue
+   const opening=isGameOpening(i,row)
+   if((row?.is_system&&!opening)||row?.extra?.type==='narrator')continue
    if(row?.is_user){
     if(before==null)return {unanswered:true,id:i}
     continue
    }
    const [item]=helper.getChatMessages(i,{role:'assistant',include_swipes:false})
-   if(!item||item.role!=='assistant'||item.is_hidden||item.message_id!==i)continue
+   if(!item||item.role!=='assistant'||(item.is_hidden&&!opening)||item.message_id!==i)continue
    if(!item.message?.trim()||item.message.trim()==='...'){
     if(before==null)return {unanswered:true,id:i}
     continue
