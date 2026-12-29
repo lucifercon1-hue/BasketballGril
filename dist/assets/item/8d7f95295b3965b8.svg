@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>木棉花丝巾</title>
+<g transform="translate(-2.2667 -1.8507) scale(1.0667 1.1144)">
+<g transform="rotate(-10 32 32)">
+<path d="M16 10Q39 17 48 9L57 46 45 43 36 55 25 36 10 49 13 30 6 25Z" fill="#a62e53" stroke="#20364c" stroke-width="2.4"/>
+<path d="M16 10Q23 26 42 27L48 9Q37 16 16 10Z" fill="#651d43" stroke="#20364c" stroke-width="2.4"/>
+<path d="M6 25Q30 37 48 9L55 45 39 56Q36 39 6 25Z" fill="#da4667" stroke="#20364c" stroke-width="2.4"/>
+<path d="M18 29Q37 32 47 17L52 43 41 51Q36 39 21 32" fill="none" stroke="#ffcc76" stroke-width="2"/>
+<g transform="translate(39 35) scale(0.61)">
+<path d="M0-7C-5-17-14-7-8-2C-19-1-13 12-5 7C-5 19 8 14 6 6C15 11 18-3 8-3C15-11 3-16 0-7Z" fill="#bc2d50" stroke="#ffdd8d" stroke-width="1.8"/>
+<circle cx="0" cy="0" r="3.6" fill="#ffce51" stroke="#ffdd8d" stroke-width="1.4"/>
+</g>
+</g>
+<g transform="translate(11 13) scale(0.77)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</g>
+</svg>

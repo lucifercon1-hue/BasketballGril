@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>七星鱼</title>
+<defs>
+<linearGradient id="f25F" x2="0" y2="1"><stop offset="0" stop-color="#94badc"/><stop offset="1" stop-color="#3c5183"/></linearGradient>
+<linearGradient id="f25B" x2="0" y2="1"><stop offset="0" stop-color="#253c68"/><stop offset="0.5" stop-color="#445684"/><stop offset="1" stop-color="#809ab6"/></linearGradient>
+<clipPath id="f25C"><path d="M9 64C13 43 36 36 56 42Q84 53 96 54L96 74C78 73 57 89 32 86C14 84 7 73 9 64Z"/></clipPath>
+</defs>
+<g transform="translate(3.84 3.84) scale(.94)">
+<g transform="rotate(-9 64 64)">
+<g transform="translate(0 64) scale(1 1) translate(0 -64)">
+<path d="M85 57Q100 52 108 42Q119 33 121 49Q127 64 121 81Q117 95 107 85Q98 75 85 73Z" fill="url(#f25F)" stroke="#20364c" stroke-width="3.8"/>
+<path d="M98 59l14-9M101 65h14M98 71l14 8" fill="none" stroke="#fff4c3" stroke-width="3" opacity="0.77"/>
+<path d="M29 48Q35 30 52 30C73 30 77 46 97 42L91 61Z" fill="url(#f25F)" stroke="#20364c" stroke-width="3.8"/>
+<path d="M45 40l6-5M57 41l6-4M69 46l6-4M81 50l5-4" fill="none" stroke="#fff4c3" stroke-width="3" opacity="0.85"/>
+<path d="M57 83Q57 101 75 101Q78 97 73 78Z" fill="url(#f25F)" stroke="#20364c" stroke-width="3.5"/>
+<path d="M30 83Q36 102 48 101Q51 98 47 83Z" fill="url(#f25F)" stroke="#20364c" stroke-width="3.5"/>
+<path d="M9 64C13 43 36 36 56 42Q84 53 96 54L96 74C78 73 57 89 32 86C14 84 7 73 9 64Z" fill="url(#f25B)"/>
+<g clip-path="url(#f25C)">
+<path d="M1 71Q29 88 66 75Q94 65 105 69V108H1Z" fill="#fff9e9"/>
+<ellipse cx="47" cy="54" rx="3.8" ry="3.8" fill="#ffce55"/>
+<ellipse cx="55" cy="61" rx="3" ry="3" fill="#ffce55"/>
+<ellipse cx="60" cy="50" rx="3" ry="3" fill="#ffce55"/>
+<ellipse cx="68" cy="58" rx="4" ry="4" fill="#ffce55"/>
+<ellipse cx="74" cy="69" rx="3" ry="3" fill="#ffce55"/>
+<ellipse cx="81" cy="59" rx="3.4" ry="3.4" fill="#ffce55"/>
+<ellipse cx="90" cy="66" rx="3" ry="3" fill="#ffce55"/>
+<path d="M39 49Q48 57 42 70" fill="none" stroke="#20364c" stroke-width="2.4" opacity="0.3"/>
+<path d="M22 51Q28 44 38 42" fill="none" stroke="#fff" stroke-width="4.2" opacity="0.74"/>
+<ellipse cx="44" cy="41" rx="2.2" ry="1.8" fill="#fff" opacity="0.75"/>
+</g>
+<path d="M9 64C13 43 36 36 56 42Q84 53 96 54L96 74C78 73 57 89 32 86C14 84 7 73 9 64Z" fill="none" stroke="#20364c" stroke-width="4.25"/>
+<path d="M46 68Q58 64 66 79Q65 84 56 82Q46 81 46 68Z" fill="url(#f25F)" stroke="#20364c" stroke-width="3.1"/>
+<path d="M51 72l8 5" fill="none" stroke="#fff4c3" stroke-width="2.6"/>
+</g>
+<ellipse cx="34" cy="73" rx="6" ry="3.2" fill="#ff9492" opacity="0.9"/>
+<ellipse cx="31" cy="61" rx="10" ry="10.6" fill="#fff"/>
+<ellipse cx="31" cy="61" rx="8" ry="8.5" fill="#20364c"/>
+<ellipse cx="31.5" cy="64" rx="5.12" ry="3.2" fill="#5483a1" opacity="0.68"/>
+<ellipse cx="29" cy="58.4" rx="2.88" ry="2.88" fill="#fff"/>
+<ellipse cx="34" cy="63.8" rx="1.44" ry="1.44" fill="#fff"/>
+<path d="M13 68q3 4 6-1q4 4 7-1" fill="none" stroke="#20364c" stroke-width="2.6"/>
+</g>
+</g>
+</svg>
