@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>蓉江之夜</title>
+<g transform="rotate(-13 32 32)">
+<path d="M9 13H55Q59 13 59 17V26C51 26 51 38 59 38V47Q59 51 55 51H9Q5 51 5 47V38C13 38 13 26 5 26V17Q5 13 9 13Z" fill="#7463c9" stroke="#20364c" stroke-width="2.4"/>
+<path d="M7 40Q24 46 57 39V46Q57 49 54 49H10Q7 49 7 46Z" fill="#5046a3" stroke="none" stroke-width="0"/>
+<path d="M10 18H37M11 46H37" fill="none" stroke="#fff5dc" stroke-width="1.7"/>
+<path d="M42 15V18M42 23V26M42 31V34M42 39V42M42 47V49" fill="none" stroke="#20364c" stroke-width="1.8"/>
+<path d="M47 22H52M47 27H50M47 32H49M47 37H50M47 42H52" fill="none" stroke="#fff5dc" stroke-width="1.9"/>
+<path d="M28 21A10 10 0 1 0 35 35Q24 35 28 21Z" fill="#ffce51" stroke="#20364c" stroke-width="1.7"/>
+<g transform="translate(34 26) scale(0.61)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#fff5dc" stroke="#20364c" stroke-width="1.6"/>
+</g>
+<path d="M16 41Q20 39 25 41T36 41" fill="none" stroke="#96edfc" stroke-width="2"/>
+</g>
+<g transform="translate(49 8) scale(0.74)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+<g transform="translate(14 53) scale(0.75)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

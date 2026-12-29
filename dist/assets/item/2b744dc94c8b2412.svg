@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>跳绳</title>
+<g transform="rotate(-15 32 32)">
+<path d="M19 25C-3 34 13 57 35 54S61 32 46 26C29 18 4 43 26 48C42 52 54 35 38 21" fill="none" stroke="#20364c" stroke-width="5.7"/>
+<path d="M19 25C-3 34 13 57 35 54S61 32 46 26C29 18 4 43 26 48C42 52 54 35 38 21" fill="none" stroke="#ffce51" stroke-width="2.2"/>
+<g transform="rotate(17 19 25)">
+<rect x="15" y="6" width="9" height="24" rx="4" fill="#fa6461" stroke="#20364c" stroke-width="2.4"/>
+<path d="M16 21H23M16 25H23" fill="none" stroke="#20364c" stroke-width="1.8"/>
+<path d="M18 10V16" fill="none" stroke="#fff" stroke-width="1.8"/>
+</g>
+<g transform="rotate(40 38 21)">
+<rect x="33" y="3" width="9" height="24" rx="4" fill="#36c9b6" stroke="#20364c" stroke-width="2.4"/>
+<path d="M34 18H41M34 22H41" fill="none" stroke="#20364c" stroke-width="1.8"/>
+<path d="M36 7V13" fill="none" stroke="#fff" stroke-width="1.8"/>
+</g>
+</g>
+</svg>
