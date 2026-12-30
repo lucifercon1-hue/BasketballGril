@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>橘子味能量糖</title>
+<g transform="rotate(-28 32 32)">
+<path d="M21 29 9 21Q6 19 6 23V41Q6 45 9 43L21 35ZM43 29 55 21Q58 19 58 23V41Q58 45 55 43L43 35Z" fill="#36c9b6" stroke="#20364c" stroke-width="2.4"/>
+<path d="M10 31 17 32M54 33 47 32" fill="none" stroke="#20364c" stroke-width="1.8"/>
+<rect x="15" y="16" width="34" height="32" rx="10" fill="#ff9243" stroke="#20364c" stroke-width="2.4"/>
+<path d="M17 36Q33 46 47 29V37Q47 46 38 46H26Q18 46 17 38Z" fill="#f4623e" stroke="none" stroke-width="0"/>
+<circle cx="32" cy="32" r="11" fill="#fff5dc" stroke="none" stroke-width="2.3"/>
+<circle cx="32" cy="32" r="8.5" fill="#ff9243" stroke="none" stroke-width="2.3"/>
+<path d="M32 24V40M25 28 39 36M25 36 39 28" fill="none" stroke="#fff5dc" stroke-width="1.7"/>
+<path d="M19 26Q19 21 24 20" fill="none" stroke="#fff" stroke-width="2.6"/>
+</g>
+<g transform="translate(12 15) scale(0.88)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+<g transform="translate(52 48) scale(0.65)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

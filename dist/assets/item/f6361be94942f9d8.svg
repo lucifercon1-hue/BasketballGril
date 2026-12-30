@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#20364c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<title>复古金扣礼盒</title>
+<g transform="translate(1.1034 1.1034) scale(0.9655)">
+<g transform="rotate(-10 32 32)">
+<rect x="8" y="12" width="48" height="45" rx="6" fill="#722548"/>
+<rect x="8" y="7" width="48" height="45" rx="6" fill="#bb4062"/>
+<rect x="12" y="11" width="40" height="37" rx="4" fill="#612c47" stroke="#ffb97a" stroke-width="1.5"/>
+<g transform="translate(23 23) scale(0.9)"><circle r="10" fill="#f3a039"/><circle r="7" fill="#ffdc70" stroke="#fff3ac" stroke-width="1.7"/><path d="M-2 0h.2m4 0h.2" stroke-width="3.2"/></g>
+<g transform="translate(41 23) scale(0.9)"><circle r="10" fill="#f3a039"/><circle r="7" fill="#ffdc70" stroke="#fff3ac" stroke-width="1.7"/><path d="M-2 0h.2m4 0h.2" stroke-width="3.2"/></g>
+<g transform="translate(22 40) scale(0.6)"><circle r="10" fill="#f3a039"/><circle r="7" fill="#ffdc70" stroke="#fff3ac" stroke-width="1.7"/><path d="M-2 0h.2m4 0h.2" stroke-width="3.2"/></g>
+<g transform="translate(41 40) scale(0.6)"><circle r="10" fill="#f3a039"/><circle r="7" fill="#ffdc70" stroke="#fff3ac" stroke-width="1.7"/><path d="M-2 0h.2m4 0h.2" stroke-width="3.2"/></g>
+</g>
+<path d="M51 4q1 6 7 7-6 1-7 7-1-6-7-7 6-1 7-7Z" fill="#fff3b2" stroke-width="1.7"/>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#20364c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<title>压花棋盘</title>
+<g transform="translate(1.3787 1.8553) scale(0.9532)">
+<g transform="rotate(9 32 33)">
+<rect x="7" y="11" width="50" height="46" rx="6" fill="#bc6576"/>
+<rect x="7" y="7" width="50" height="46" rx="6" fill="#f3a3ab"/>
+<rect x="12" y="12" width="40" height="36" rx="3" fill="#fff5da" stroke-width="1.6"/>
+<path d="M22 12v36m10-36v36m10-36v36M12 21h40M12 30h40M12 39h40" stroke="#d6a87b" stroke-width="1.2"/>
+<circle cx="21" cy="21" r="6" fill="#73cbb6"/><circle cx="43" cy="39" r="6" fill="#73cbb6"/>
+<circle cx="42" cy="21" r="9" fill="#fff"/>
+<path d="M42 18c-4-8-10 3-3 4-5 6 5 8 4 2 7 5 9-6 2-4 4-6-5-7-3-2" stroke="none" fill="#ec7693"/>
+<circle cx="42" cy="21" r="2" fill="#ffcf52" stroke="none"/></g>
+<circle cx="17" cy="46" r="11" fill="#fff7f1"/>
+<path d="M17 40v12m-6-6h12m-10-4 8 8m0-8-8 8" stroke="#ee7695" stroke-width="5"/>
+<circle cx="17" cy="46" r="3" fill="#ffcf53" stroke-width="1.3"/>
+<path d="M53 3q1 5 5 6-4 1-5 6-1-5-5-6 4-1 5-6Z" fill="#ffcf52" stroke-width="1.5"/>
+</g>
+</svg>
