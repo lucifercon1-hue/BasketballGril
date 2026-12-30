@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#20364c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<title>十一号话筒防风套</title>
+<g transform="translate(-0.8106 0.0529) scale(0.9868)">
+<g transform="rotate(-21 21 31)">
+<rect x="16" y="28" width="11" height="26" rx="3" fill="#7493ab"/>
+<rect x="9" y="9" width="25" height="30" rx="12" fill="#ffdb55"/>
+<path d="M14 22q0-6 5-8" stroke="#fff6bf" stroke-width="3"/>
+<path d="M16 39h11v5H16Z" fill="#e4f9fd"/></g>
+<g transform="rotate(20 41 32)">
+<rect x="34" y="30" width="14" height="30" rx="4" fill="#43637d"/>
+<rect x="33" y="41" width="16" height="7" rx="2" fill="#c4e8fa"/>
+<rect x="25" y="5" width="32" height="38" rx="15" fill="#ff732e"/>
+<path d="M30 22q0-8 7-11" stroke="#ffbf75" stroke-width="3"/>
+<path d="M35 24l3-3v12m6-9 3-3v12" stroke="#fff9e6" stroke-width="3.6"/>
+<path d="M41 52v2" stroke="#bde4f6"/></g>
+</g>
+</svg>

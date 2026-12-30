@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>运动饮料</title>
+<g transform="rotate(14 32 32)">
+<path d="M24 13V18L17 25Q15 28 16 32L18 35V43L16 47V53Q16 58 22 58H42Q48 58 48 53V47L46 43V35L48 32Q49 28 47 25L40 18V13Z" fill="#bef3ff" stroke="#20364c" stroke-width="2.4"/>
+<rect x="22" y="6" width="20" height="9" rx="2" fill="#55baf6" stroke="#20364c" stroke-width="2.4"/>
+<path d="M27 9V12M32 9V12M37 9V12" fill="none" stroke="#236ea8" stroke-width="1.6"/>
+<path d="M19 48Q30 45 45 48V53Q45 56 40 56H23Q19 56 19 53Z" fill="#55baf6" stroke="none" stroke-width="0"/>
+<rect x="16" y="27" width="32" height="18" rx="3" fill="#228bdb" stroke="#20364c" stroke-width="2"/>
+<path d="M18 29H46L18 40Z" fill="#36c9b6" stroke="none" stroke-width="0"/>
+<path d="M33 23 23 38H31L29 49 41 33H33L37 23Z" fill="#ffce51" stroke="#20364c" stroke-width="1.8"/>
+<path d="M22 25 27 20M22 51V53" fill="none" stroke="#fff" stroke-width="2.8"/>
+</g>
+<g transform="translate(51 18) scale(0.8)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

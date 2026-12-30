@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>乖，说准话</title>
+<g transform="rotate(-6 32 32)">
+<path d="M46 38C55 34 58.5 25 52 19C47 14.5 41 18.5 43.5 24.5C45 28 49.5 28 50.5 24.5" fill="none" stroke="#20364c" stroke-width="5.6"/>
+<path d="M46 38C55 34 58.5 25 52 19C47 14.5 41 18.5 43.5 24.5C45 28 49.5 28 50.5 24.5" fill="none" stroke="#ff9243" stroke-width="2.8"/>
+<g transform="rotate(-12 28 36)">
+<ellipse cx="28" cy="36" rx="18.5" ry="10.5" fill="none" stroke="#20364c" stroke-width="10"/>
+<ellipse cx="28" cy="36" rx="18.5" ry="10.5" fill="none" stroke="#b54b68" stroke-width="5.4"/>
+<ellipse cx="28" cy="36" rx="18.5" ry="10.5" fill="none" stroke="#ffc2cf" stroke-width="1" stroke-dasharray="2 5"/>
+<rect x="39.5" y="34.8" width="9" height="11.5" rx="2.6" fill="#ffce51" stroke="#20364c" stroke-width="2"/>
+<rect x="42.5" y="37.5" width="3" height="6" rx="1" fill="#fff5dc" stroke="#20364c" stroke-width="1.3"/>
+</g>
+<path d="M31 46.5Q32 50 33 51.5" fill="none" stroke="#20364c" stroke-width="2.2"/>
+<circle cx="34" cy="54.5" r="4.8" fill="#ffce51" stroke="#20364c" stroke-width="2"/>
+<path d="M34 56.3C32.8 54.6 30.5 53.3 30.5 51.9C30.5 50.7 32.2 50.2 34 51.5C35.8 50.2 37.5 50.7 37.5 51.9C37.5 53.3 35.2 54.6 34 56.3Z" fill="#b54b68" stroke="none"/>
+<circle cx="46.7" cy="39.3" r="3" fill="#ffce51" stroke="#20364c" stroke-width="1.8"/>
+<circle cx="46.7" cy="39.3" r="1.1" fill="#fff5dc" stroke="none"/>
+<g transform="translate(12 17) scale(0.8)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+<circle cx="51" cy="50" r="1.8" fill="#ff8fa8" stroke="#20364c" stroke-width="1.2"/>
+</g>
+</svg>

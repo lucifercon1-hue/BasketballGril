@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#20364c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<title>双人修车手套</title>
+<g transform="translate(1.9745 1.1404) scale(0.9532)">
+<g transform="rotate(-17 23 32)">
+<path d="M12 47Q7 40 7 31L8 14q3-6 6 0v10V8q3-6 7-1v16-17q4-5 7 0v17-12q4-5 7 1v18l4-5q5-3 6 2l-6 11-9 10Z" fill="#547da4"/>
+<path d="M14 32h14v8H14Z" fill="#88b6d4" stroke-width="1.6"/>
+<rect x="10" y="45" width="22" height="10" rx="3" fill="#8ec8e7"/></g>
+<g transform="rotate(17 43 38)">
+<path d="M36 51l-9-10q-4-8 1-8l5 4V23q2-5 5-1v9-14q3-4 6 0v14-12q3-4 6 0v14-9q3-4 6 0v13l-3 14Z" fill="#9ae7d6"/>
+<path d="M40 38h10m-10 5h8" stroke="#429f98" stroke-width="2.2"/>
+<rect x="33" y="48" width="21" height="11" rx="3" fill="#5188b0"/>
+<path d="M39 53h4q-1-5 3-4 3 1 1 4 2 5-4 4-4 0-4-4Z" fill="#ffacd5" stroke-width="1.2"/></g>
+</g>
+</svg>

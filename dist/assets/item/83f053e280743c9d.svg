@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#20364c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<title>晚间广播纪念磁带</title>
+<g transform="translate(0.5463 0.0529) scale(0.9868)">
+<g transform="rotate(11 33 32)">
+<rect x="12" y="8" width="42" height="43" rx="4" fill="#a93259"/>
+<path d="M18 13h30v16H18Z" fill="#65385c" stroke="#ffcb7c" stroke-width="1.6"/>
+<path d="M33 14v14M18 20h30" stroke="#ffcb7c" stroke-width="1.4"/>
+<path d="M42 14q-1 5 4 5-8 2-4-5Z" fill="#fffaad" stroke="none"/></g>
+<g transform="rotate(-10 32 39)">
+<rect x="6" y="21" width="52" height="35" rx="5" fill="#ad345b"/>
+<rect x="10" y="25" width="44" height="21" rx="3" fill="#ffe4bc" stroke-width="1.7"/>
+<path d="M15 29h17m5 0h11" stroke="#d87268" stroke-width="1.8"/>
+<rect x="15" y="33" width="34" height="10" rx="5" fill="#5a3d55" stroke-width="1.7"/>
+<circle cx="21" cy="38" r="4" fill="#fff8dc" stroke-width="1.6"/><circle cx="43" cy="38" r="4" fill="#fff8dc" stroke-width="1.6"/>
+<path d="M29 38h6" stroke="#c68979" stroke-width="3"/>
+<path d="M18 56l3-7h22l3 7Z" fill="#ee8193" stroke-width="1.8"/>
+<path d="M26 53h0m12 0h0" stroke-width="2.4"/></g>
+</g>
+</svg>
