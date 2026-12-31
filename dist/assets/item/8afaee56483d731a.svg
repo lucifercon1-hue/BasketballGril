@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>跳蛋</title>
+<g transform="rotate(-12 32 32)">
+<path d="M31 43C32 51 24 57 29.5 59C36 61 36.5 48 43 46.5" fill="none" stroke="#20364c" stroke-width="4.4"/>
+<path d="M31 43C32 51 24 57 29.5 59C36 61 36.5 48 43 46.5" fill="none" stroke="#36c9b6" stroke-width="1.9"/>
+<path d="M11 13.8Q6.6 20 11 26.2M8 10.5Q3 20 8 29.5" fill="none" stroke="#ff9243" stroke-width="2.5"/>
+<path d="M29.5 6.5C38.8 6.5 45.5 14.5 45.5 24.8C45.5 35.5 38.6 44.8 29.5 46.5C20.4 44.8 13.5 35.5 13.5 24.8C13.5 14.5 20.2 6.5 29.5 6.5Z" fill="#ff8fa8" stroke="none"/>
+<path d="M16 32C18 39.8 23.2 44.4 29.5 46C35.5 44.4 40.8 40.2 43.2 33C39.6 37.5 34.7 39.7 29.5 40.2C24 40.7 19.4 38.4 16 32Z" fill="#eb77a0" stroke="none"/>
+<path d="M29.5 6.5C38.8 6.5 45.5 14.5 45.5 24.8C45.5 35.5 38.6 44.8 29.5 46.5C20.4 44.8 13.5 35.5 13.5 24.8C13.5 14.5 20.2 6.5 29.5 6.5Z" fill="none" stroke="#20364c" stroke-width="2.4"/>
+<path d="M14.4 24.8Q29.5 32 44.6 24.8" fill="none" stroke="#20364c" stroke-width="1.7"/>
+<path d="M19.2 17.2Q21.5 11.6 27.5 10.2" fill="none" stroke="#fff" stroke-width="2.4"/>
+<circle cx="18.2" cy="23.8" r="1.45" fill="#fff" stroke="none"/>
+<g transform="rotate(20 49 49)">
+<rect x="41" y="36.5" width="16.5" height="25.5" rx="8.25" fill="#36c9b6" stroke="#20364c" stroke-width="2.4"/>
+<path d="M42.5 45V48.2" fill="none" stroke="#fff" stroke-width="1.5"/>
+<rect x="44.1" y="39.4" width="10.3" height="13.6" rx="5.1" fill="#a8efe5" stroke="#20364c" stroke-width="1.8"/>
+<circle cx="49.25" cy="46.2" r="3.4" fill="#ff8fa8" stroke="#20364c" stroke-width="1.6"/>
+<path d="M47.6 46.2H50.9M49.25 44.6V47.8" fill="none" stroke="#fff5dc" stroke-width="1.5"/>
+<circle cx="46.5" cy="56.1" r="1.35" fill="#ffce51" stroke="#20364c" stroke-width="1.2"/>
+<circle cx="52" cy="56.1" r="1.35" fill="#ff8fa8" stroke="#20364c" stroke-width="1.2"/>
+</g>
+<g transform="translate(51 10) scale(0.88)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+<g transform="translate(11.5 41) scale(0.58)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</g>
+</svg>

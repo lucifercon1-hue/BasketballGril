@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>肌贴</title>
+<g transform="rotate(-12 32 32)">
+<path d="M9 38H38L55 48V56L33 52H13Z" fill="#36c9b6" stroke="#20364c" stroke-width="2.4"/>
+<path d="M32 39H57L54 48 57 55H34Q24 55 20 48Z" fill="#ff8fa8" stroke="#20364c" stroke-width="2.4"/>
+<path d="M43 43 41 50M49 43 47 50" fill="none" stroke="#c84769" stroke-width="1.7"/>
+<path d="M7 30Q7 14 25 14H34Q49 14 49 32Q49 50 34 50H23Z" fill="#da547c" stroke="#20364c" stroke-width="2.4"/>
+<path d="M33 16Q46 25 39 45" fill="none" stroke="#ff8fa8" stroke-width="3"/>
+<ellipse cx="23" cy="32" rx="16" ry="18" fill="#ff8fa8" stroke="#20364c" stroke-width="2.3"/>
+<ellipse cx="23" cy="32" rx="9" ry="10" fill="#fff5dc" stroke="#20364c" stroke-width="2"/>
+<ellipse cx="24" cy="32" rx="5.5" ry="6.5" fill="#9fb6ca" stroke="#20364c" stroke-width="1.7"/>
+<path d="M12 29Q13 22 20 19" fill="none" stroke="#fff" stroke-width="2.4"/>
+</g>
+<g transform="translate(50 12) scale(0.9)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>留一格</title>
+<g transform="rotate(-5 32 32)">
+<rect x="21.5" y="43" width="21.5" height="18" rx="2.4" fill="#fff5dc" stroke="#20364c" stroke-width="2.2"/>
+<circle cx="48.5" cy="12.5" r="3.7" fill="#ff8fa8" stroke="#20364c" stroke-width="2.2"/>
+<rect x="8" y="14" width="48" height="37" rx="8.5" fill="#ff9243" stroke="#20364c" stroke-width="2.4"/>
+<circle cx="13.5" cy="20" r="1.6" fill="#ffce51" stroke="#20364c" stroke-width="1.2"/>
+<rect x="42.5" y="21" width="9.5" height="7" rx="2.3" fill="#ffce51" stroke="#20364c" stroke-width="2"/>
+<path d="M45.3 23.5H49.4" fill="none" stroke="#fff" stroke-width="1.4"/>
+<rect x="42.5" y="32" width="9.5" height="6.8" rx="2.2" fill="#a8efe5" stroke="#20364c" stroke-width="2"/>
+<path d="M44.2 36.8L46.5 34.4" fill="none" stroke="#fff" stroke-width="1.4"/>
+<circle cx="27.5" cy="34.5" r="12" fill="#fff5dc" stroke="#20364c" stroke-width="2.4"/>
+<circle cx="27.5" cy="34.5" r="8.7" fill="#36c9b6" stroke="#20364c" stroke-width="2"/>
+<circle cx="27.5" cy="34.5" r="5.4" fill="#20364c"/>
+<circle cx="25.2" cy="32.2" r="1.8" fill="#fff"/>
+<circle cx="30.2" cy="37.3" r="0.95" fill="#fff"/>
+<path d="M32.2 60.1C30.7 58 27.8 56.2 28 54.1C28.1 52.5 30.3 52.1 32.2 54C34.1 52.1 36.3 52.5 36.4 54.1C36.6 56.2 33.7 58 32.2 60.1Z" fill="#ff8fa8" stroke="#20364c" stroke-width="1.4"/>
+<g transform="translate(10.5 9.5) scale(0.72)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+<circle cx="54" cy="54" r="1.7" fill="#ffce51" stroke="#20364c" stroke-width="1.2"/>
+</g>
+</svg>

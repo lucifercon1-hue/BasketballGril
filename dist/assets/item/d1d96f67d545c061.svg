@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>变向标志杆</title>
+<g transform="translate(44 42)">
+<path d="M-11 0 -7-6H7L11 0V3H-11Z" fill="#355887" stroke="#20364c" stroke-width="2.4"/>
+<rect x="-3" y="-37" width="6" height="32" rx="2" fill="#ff9243" stroke="#20364c" stroke-width="2.4"/>
+<path d="M-1.6-29H1.6M-1.6-19H1.6" fill="none" stroke="#fff5dc" stroke-width="4"/>
+<path d="M-8 0H7" fill="none" stroke="#7da6c8" stroke-width="1.5"/>
+</g>
+<path d="M9 32Q12 22 24 21" fill="none" stroke="#36c9b6" stroke-width="3"/>
+<path d="M21 16 29 21 21 26Z" fill="#36c9b6" stroke="#20364c" stroke-width="1.6"/>
+<g transform="translate(21 54)">
+<path d="M-11 0 -7-6H7L11 0V3H-11Z" fill="#355887" stroke="#20364c" stroke-width="2.4"/>
+<rect x="-3" y="-37" width="6" height="32" rx="2" fill="#ff9243" stroke="#20364c" stroke-width="2.4"/>
+<path d="M-1.6-29H1.6M-1.6-19H1.6" fill="none" stroke="#fff5dc" stroke-width="4"/>
+<path d="M-8 0H7" fill="none" stroke="#7da6c8" stroke-width="1.5"/>
+</g>
+<path d="M38 54Q48 55 53 50" fill="none" stroke="#36c9b6" stroke-width="3"/>
+</svg>

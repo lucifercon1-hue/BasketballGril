@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>今晚的身份</title>
+<g transform="rotate(-4 32 32)">
+<g transform="rotate(-27 32 43)">
+<rect x="24" y="13" width="16" height="30" rx="4" fill="#36c9b6" stroke="#20364c" stroke-width="2.2"/>
+<path d="M32 19L36 21V25C36 28.4 32 30.8 32 30.8C32 30.8 28 28.4 28 25V21Z" fill="#fff5dc"/>
+</g>
+<g transform="rotate(27 32 43)">
+<rect x="24" y="13" width="16" height="30" rx="4" fill="#b18ae7" stroke="#20364c" stroke-width="2.2"/>
+<path d="M32 19L37.5 24L32 29.5L26.5 24Z" fill="#fff5dc"/>
+</g>
+<g transform="rotate(-9 32 43)">
+<rect x="24" y="13" width="16" height="30" rx="4" fill="#ffce51" stroke="#20364c" stroke-width="2.2"/>
+<circle cx="32" cy="24.5" r="5.2" fill="none" stroke="#fff5dc" stroke-width="2"/>
+<path d="M29.5 24.6L31.3 26.5L34.8 22.5" fill="none" stroke="#fff5dc" stroke-width="2.2"/>
+</g>
+<g transform="rotate(9 32 43)">
+<rect x="24" y="13" width="16" height="30" rx="4" fill="#ff8fa8" stroke="#20364c" stroke-width="2.2"/>
+<path d="M32 29.5C29.5 27 25 24.6 25 21.4C25 19.1 27.8 17.8 30.1 19.1C31 19.6 31.6 20.3 32 21.1C32.4 20.3 33 19.6 33.9 19.1C36.2 17.8 39 19.1 39 21.4C39 24.6 34.5 27 32 29.5Z" fill="#fff5dc"/>
+</g>
+<rect x="8.5" y="41" width="47" height="15.5" rx="7" fill="#8f3d5a" stroke="#20364c" stroke-width="2.4"/>
+<rect x="12.5" y="44.7" width="39" height="7.2" rx="3.6" fill="#fff5dc" stroke="#20364c" stroke-width="1.8"/>
+<circle cx="32" cy="52" r="2.4" fill="#ffce51" stroke="#20364c" stroke-width="1.5"/>
+<path d="M47 54.5Q54 48.8 55.5 43" fill="none" stroke="#20364c" stroke-width="3.4"/>
+<path d="M47 54.5Q54 48.8 55.5 43" fill="none" stroke="#ffce51" stroke-width="1.5"/>
+<circle cx="55.5" cy="42.5" r="2.7" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+<g transform="translate(51 11) scale(0.8)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+<circle cx="11" cy="31" r="1.7" fill="#ff8fa8" stroke="#20364c" stroke-width="1.2"/>
+</g>
+</svg>

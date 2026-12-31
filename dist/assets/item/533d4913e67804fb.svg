@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" stroke-linecap="round" stroke-linejoin="round">
+<title>印歪的仓鼠贴纸</title>
+<g transform="translate(-0.4144 -0.2883) scale(1.009)">
+<g transform="rotate(11 32 32)">
+<rect x="11" y="8" width="42" height="48" rx="6" fill="#a8efe5" stroke="#20364c" stroke-width="2.4"/>
+<path d="M39 56Q41 43 53 42L42 55Z" fill="#fff" stroke="#20364c" stroke-width="1.8"/>
+<g transform="rotate(-28 32 32)">
+<circle cx="22" cy="23" r="7" fill="#e6a35d" stroke="#fff" stroke-width="5"/>
+<circle cx="42" cy="23" r="7" fill="#e6a35d" stroke="#fff" stroke-width="5"/>
+<ellipse cx="32" cy="33" rx="17" ry="14" fill="#fff5dc" stroke="#fff" stroke-width="5"/>
+<circle cx="22" cy="23" r="6" fill="#edac66" stroke="#20364c" stroke-width="2"/>
+<circle cx="42" cy="23" r="6" fill="#edac66" stroke="#20364c" stroke-width="2"/>
+<ellipse cx="32" cy="33" rx="17" ry="14" fill="#fff5dc" stroke="#20364c" stroke-width="2"/>
+<path d="M16 32Q18 20 29 20Q29 29 16 32M48 32Q46 20 35 20Q35 29 48 32" fill="#edac66" stroke="none" stroke-width="0"/>
+<circle cx="25" cy="32" r="2" fill="#20364c" stroke="none" stroke-width="2.3"/>
+<circle cx="39" cy="32" r="2" fill="#20364c" stroke="none" stroke-width="2.3"/>
+<ellipse cx="22" cy="37" rx="3" ry="1.9" fill="#ff8fa8" stroke="none" stroke-width="2.3"/>
+<ellipse cx="42" cy="37" rx="3" ry="1.9" fill="#ff8fa8" stroke="none" stroke-width="2.3"/>
+<path d="M28 37Q30 39 32 36Q34 39 36 37" fill="none" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</g>
+<g transform="translate(51 14) scale(0.8)">
+<path d="M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6Z" fill="#ffce51" stroke="#20364c" stroke-width="1.6"/>
+</g>
+</g>
+</svg>
